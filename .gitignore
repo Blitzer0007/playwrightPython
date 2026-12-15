@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+.pytest_cache/
+reports/
+config/.env
+config/storage_state.json
+*.pyc
+.DS_Store

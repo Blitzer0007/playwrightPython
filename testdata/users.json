@@ -1,0 +1,17 @@
+{
+  "valid_user": {
+    "first_name": "Test",
+    "last_name": "User",
+    "email": "testuser@mailinator.com",
+    "password": "Test@12345"
+  },
+  "invalid_user": {
+    "email": "wrong@mailinator.com",
+    "password": "wrongpassword"
+  },
+  "new_user_template": {
+    "first_name": "New",
+    "last_name": "Account",
+    "password": "Test@12345"
+  }
+}
